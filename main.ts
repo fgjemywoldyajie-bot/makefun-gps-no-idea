@@ -1,4 +1,6 @@
 // Entry for make.fun — writes the judged artifact to /output/entry.txt.
+// One line, one joke: the GPS never admits it is lost.
+// Voice: calm, chirpy, confidently wrong — the joke lands in the reroute.
 // Deterministic: no network, no randomness, no clock. The same bytes every run.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
